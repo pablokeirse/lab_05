@@ -10,6 +10,12 @@ services:
       POSTGRES_DB: bird_api
     volumes:
       - db:/var/lib/postgresql
+  adminer:
+    image: adminer
+    container_name: adminer_lab05
+    restart: always
+    ports:
+      - "8080:8080"
 
 volumes:
   db:
